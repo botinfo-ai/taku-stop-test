@@ -1,0 +1,341 @@
+{
+ "driving": [
+  {
+   "base_speed_end_mps": 0.0,
+   "base_still_after_s": 0.369,
+   "base_tilt_max_deg": 0.0,
+   "base_travel_m": 0.04,
+   "first_on_floor": null,
+   "head_ahead_max_m": 0.06,
+   "head_peak_mps": 0.5,
+   "head_z_min_m": 1.453,
+   "mode": "wheels_zero",
+   "speed_at_stop_mps": 0.494,
+   "speed_mps": 0.5,
+   "wheel_lift_max_mm": 0.1
+  },
+  {
+   "base_speed_end_mps": 0.298,
+   "base_still_after_s": null,
+   "base_tilt_max_deg": 0.0,
+   "base_travel_m": 1.566,
+   "first_on_floor": null,
+   "head_ahead_max_m": 1.568,
+   "head_peak_mps": 0.49,
+   "head_z_min_m": 1.453,
+   "mode": "wheels_off",
+   "speed_at_stop_mps": 0.494,
+   "speed_mps": 0.5,
+   "wheel_lift_max_mm": 0.0
+  },
+  {
+   "base_speed_end_mps": 0.023,
+   "base_still_after_s": null,
+   "base_tilt_max_deg": 0.5,
+   "base_travel_m": 0.604,
+   "first_on_floor": [
+    1.291,
+    "right_wrist_yaw_link"
+   ],
+   "head_ahead_max_m": 0.069,
+   "head_peak_mps": 2.93,
+   "head_z_min_m": 0.14,
+   "mode": "torque_off",
+   "speed_at_stop_mps": 0.494,
+   "speed_mps": 0.5,
+   "wheel_lift_max_mm": 5.9
+  },
+  {
+   "base_speed_end_mps": 0.298,
+   "base_still_after_s": null,
+   "base_tilt_max_deg": 0.0,
+   "base_travel_m": 1.567,
+   "first_on_floor": null,
+   "head_ahead_max_m": 1.568,
+   "head_peak_mps": 0.63,
+   "head_z_min_m": 1.452,
+   "mode": "waist_held",
+   "speed_at_stop_mps": 0.494,
+   "speed_mps": 0.5,
+   "wheel_lift_max_mm": 0.0
+  },
+  {
+   "base_speed_end_mps": 0.002,
+   "base_still_after_s": 2.567,
+   "base_tilt_max_deg": 0.1,
+   "base_travel_m": 0.022,
+   "first_on_floor": [
+    2.248,
+    "left_shoulder_yaw_link"
+   ],
+   "head_ahead_max_m": 0.082,
+   "head_peak_mps": 2.25,
+   "head_z_min_m": 0.152,
+   "mode": "wheels_zero_rest_off",
+   "speed_at_stop_mps": 0.494,
+   "speed_mps": 0.5,
+   "wheel_lift_max_mm": 0.6
+  },
+  {
+   "base_speed_end_mps": 0.0,
+   "base_still_after_s": 0.441,
+   "base_tilt_max_deg": 0.1,
+   "base_travel_m": 0.105,
+   "first_on_floor": null,
+   "head_ahead_max_m": 0.148,
+   "head_peak_mps": 0.99,
+   "head_z_min_m": 1.453,
+   "mode": "wheels_zero",
+   "speed_at_stop_mps": 0.989,
+   "speed_mps": 1.0,
+   "wheel_lift_max_mm": 0.5
+  },
+  {
+   "base_speed_end_mps": 0.672,
+   "base_still_after_s": null,
+   "base_tilt_max_deg": 0.0,
+   "base_travel_m": 3.293,
+   "first_on_floor": null,
+   "head_ahead_max_m": 3.295,
+   "head_peak_mps": 0.99,
+   "head_z_min_m": 1.453,
+   "mode": "wheels_off",
+   "speed_at_stop_mps": 0.989,
+   "speed_mps": 1.0,
+   "wheel_lift_max_mm": 0.0
+  },
+  {
+   "base_speed_end_mps": 0.002,
+   "base_still_after_s": 3.245,
+   "base_tilt_max_deg": 0.6,
+   "base_travel_m": 1.266,
+   "first_on_floor": [
+    1.289,
+    "right_wrist_yaw_link"
+   ],
+   "head_ahead_max_m": 0.641,
+   "head_peak_mps": 2.87,
+   "head_z_min_m": 0.131,
+   "mode": "torque_off",
+   "speed_at_stop_mps": 0.989,
+   "speed_mps": 1.0,
+   "wheel_lift_max_mm": 4.1
+  },
+  {
+   "base_speed_end_mps": 0.672,
+   "base_still_after_s": null,
+   "base_tilt_max_deg": 0.0,
+   "base_travel_m": 3.294,
+   "first_on_floor": null,
+   "head_ahead_max_m": 3.295,
+   "head_peak_mps": 1.1,
+   "head_z_min_m": 1.452,
+   "mode": "waist_held",
+   "speed_at_stop_mps": 0.989,
+   "speed_mps": 1.0,
+   "wheel_lift_max_mm": 0.0
+  },
+  {
+   "base_speed_end_mps": 0.004,
+   "base_still_after_s": 2.843,
+   "base_tilt_max_deg": 0.1,
+   "base_travel_m": 0.124,
+   "first_on_floor": [
+    1.706,
+    "right_gripper_rear_link"
+   ],
+   "head_ahead_max_m": 1.447,
+   "head_peak_mps": 1.35,
+   "head_z_min_m": 0.512,
+   "mode": "wheels_zero_rest_off",
+   "speed_at_stop_mps": 0.989,
+   "speed_mps": 1.0,
+   "wheel_lift_max_mm": 0.6
+  },
+  {
+   "base_speed_end_mps": 0.0,
+   "base_still_after_s": 0.524,
+   "base_tilt_max_deg": 0.1,
+   "base_travel_m": 0.229,
+   "first_on_floor": null,
+   "head_ahead_max_m": 0.285,
+   "head_peak_mps": 1.49,
+   "head_z_min_m": 1.453,
+   "mode": "wheels_zero",
+   "speed_at_stop_mps": 1.485,
+   "speed_mps": 1.5,
+   "wheel_lift_max_mm": 0.7
+  },
+  {
+   "base_speed_end_mps": 1.047,
+   "base_still_after_s": null,
+   "base_tilt_max_deg": 0.0,
+   "base_travel_m": 5.021,
+   "first_on_floor": null,
+   "head_ahead_max_m": 5.024,
+   "head_peak_mps": 1.49,
+   "head_z_min_m": 1.453,
+   "mode": "wheels_off",
+   "speed_at_stop_mps": 1.485,
+   "speed_mps": 1.5,
+   "wheel_lift_max_mm": 0.0
+  },
+  {
+   "base_speed_end_mps": 0.0,
+   "base_still_after_s": 3.548,
+   "base_tilt_max_deg": 0.4,
+   "base_travel_m": 2.01,
+   "first_on_floor": [
+    1.302,
+    "right_wrist_yaw_link"
+   ],
+   "head_ahead_max_m": 1.476,
+   "head_peak_mps": 3.07,
+   "head_z_min_m": 0.099,
+   "mode": "torque_off",
+   "speed_at_stop_mps": 1.485,
+   "speed_mps": 1.5,
+   "wheel_lift_max_mm": 3.2
+  },
+  {
+   "base_speed_end_mps": 1.046,
+   "base_still_after_s": null,
+   "base_tilt_max_deg": 0.0,
+   "base_travel_m": 5.022,
+   "first_on_floor": null,
+   "head_ahead_max_m": 5.024,
+   "head_peak_mps": 1.58,
+   "head_z_min_m": 1.452,
+   "mode": "waist_held",
+   "speed_at_stop_mps": 1.485,
+   "speed_mps": 1.5,
+   "wheel_lift_max_mm": 0.0
+  },
+  {
+   "base_speed_end_mps": 0.006,
+   "base_still_after_s": 1.358,
+   "base_tilt_max_deg": 2.0,
+   "base_travel_m": 0.188,
+   "first_on_floor": [
+    1.077,
+    "right_gripper_front_link"
+   ],
+   "head_ahead_max_m": 1.459,
+   "head_peak_mps": 2.2,
+   "head_z_min_m": 0.702,
+   "mode": "wheels_zero_rest_off",
+   "speed_at_stop_mps": 1.485,
+   "speed_mps": 1.5,
+   "wheel_lift_max_mm": 19.3
+  }
+ ],
+ "gravity_vs_friction": {
+  "folding_high_joint": [
+   83.78,
+   22.54,
+   180.0
+  ],
+  "folding_low_joint": [
+   -14.97,
+   22.54,
+   180.0
+  ],
+  "waist_pitch_joint": [
+   1.08,
+   22.54,
+   180.0
+  ],
+  "waist_yaw_joint": [
+   0.0,
+   9.3,
+   53.0
+  ]
+ },
+ "rows": [
+  {
+   "base_tilt_max_deg": 0.0,
+   "bodies_on_floor": [],
+   "first_arm_on_base": null,
+   "first_on_floor": null,
+   "hand_peak_mps": 0.0,
+   "head_below_0p5m_s": null,
+   "head_below_1m_s": null,
+   "head_drop_m": 0.0,
+   "head_peak_down_mps": 0.0,
+   "head_z_before_m": 1.454,
+   "head_z_end_m": 1.453,
+   "mode": "hold"
+  },
+  {
+   "base_tilt_max_deg": 0.0,
+   "bodies_on_floor": [
+    "left_gripper_front_link",
+    "left_gripper_rear_link",
+    "left_wrist_pitch_link",
+    "left_wrist_roll_link",
+    "right_gripper_front_link",
+    "right_gripper_rear_link",
+    "right_wrist_pitch_link",
+    "right_wrist_roll_link"
+   ],
+   "first_arm_on_base": [
+    1.666,
+    "right_wrist_roll_link"
+   ],
+   "first_on_floor": [
+    2.109,
+    "left_gripper_front_link"
+   ],
+   "hand_peak_mps": 0.87,
+   "head_below_0p5m_s": null,
+   "head_below_1m_s": 1.709,
+   "head_drop_m": 0.939,
+   "head_peak_down_mps": 1.02,
+   "head_z_before_m": 1.454,
+   "head_z_end_m": 0.515,
+   "mode": "damp_only"
+  },
+  {
+   "base_tilt_max_deg": 1.0,
+   "bodies_on_floor": [
+    "left_elbow_link",
+    "left_wrist_roll_link",
+    "left_wrist_yaw_link",
+    "right_elbow_link",
+    "right_shoulder_yaw_link",
+    "right_wrist_yaw_link"
+   ],
+   "first_arm_on_base": [
+    0.627,
+    "right_gripper_rear_link"
+   ],
+   "first_on_floor": [
+    1.267,
+    "right_wrist_yaw_link"
+   ],
+   "hand_peak_mps": 1.64,
+   "head_below_0p5m_s": 1.2,
+   "head_below_1m_s": 0.93,
+   "head_drop_m": 1.289,
+   "head_peak_down_mps": 2.69,
+   "head_z_before_m": 1.454,
+   "head_z_end_m": 0.165,
+   "mode": "torque_off"
+  },
+  {
+   "base_tilt_max_deg": 0.0,
+   "bodies_on_floor": [],
+   "first_arm_on_base": null,
+   "first_on_floor": null,
+   "hand_peak_mps": 0.06,
+   "head_below_0p5m_s": null,
+   "head_below_1m_s": null,
+   "head_drop_m": 0.001,
+   "head_peak_down_mps": 0.01,
+   "head_z_before_m": 1.454,
+   "head_z_end_m": 1.452,
+   "mode": "waist_held"
+  }
+ ],
+ "wheel_radius_m": 0.0625
+}
